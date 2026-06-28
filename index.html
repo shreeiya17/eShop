@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-Shop | Product Listing</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <h1 class="logo">E-Shop</h1>
+            <div class="nav-links">
+                <a href="index.html" class="active">Products</a>
+                <a href="cart.html" class="cart-link">
+                    🛒 Cart <span class="cart-count" id="cartCount">0</span>
+                </a>
+            </div>
+        </div>
+    </nav>
+
+    <div class="container">
+        <section class="hero">
+            <h2>Welcome to E-Shop</h2>
+            <p>Discover our amazing collection of products</p>
+        </section>
+
+        <section class="filters">
+            <input 
+                type="text" 
+                id="searchInput" 
+                placeholder="Search products..." 
+                class="search-box"
+            >
+        </section>
+
+        <section id="productsContainer" class="products-grid">
+            <div class="loading">Loading products...</div>
+        </section>
+    </div>
+
+    <footer class="footer">
+        <p>&copy; 2024 E-Shop. All rights reserved.</p>
+    </footer>
+
+    <script src="cart.js"></script>
+    <script src="listing.js"></script>
+</body>
+</html>
